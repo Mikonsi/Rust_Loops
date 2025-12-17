@@ -24,7 +24,7 @@ fn main() {
     };
         println!("On the {}{} day of Christmas my true love gave to me...", counter, suffix);
         if counter == 1 {
-            println!("A {}", gifts);
+            println!("\tA {}", gifts[0]);
         } else {
         index_recursion((counter-1) as isize, &gifts);
         }
