@@ -30,7 +30,7 @@ fn main() {
         }
     }
 }
-// & means it's a reference, [&str] is a reference to a str inside an array
+
 fn index_recursion(mut i: isize, gifts: &[&str]) {
     if i < 0 {
         return;
